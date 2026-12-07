@@ -3,7 +3,7 @@ import { updates, support } from '../data';
 import { PlayIcon } from '../components/icons';
 
 const URL_RE = /(https?:\/\/[^\s]+)/g;
-const SITE = 'https://jerod-cox-thailand.vercel.app';
+const SITE = 'https://www.jerodinthailand.com';
 
 function linkify(text) {
   return text.split(URL_RE).map((part, i) => {
