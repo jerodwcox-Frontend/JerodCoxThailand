@@ -46,6 +46,11 @@ export const updates = [
     slug: "week-65-he-keeps-adding-to-the-vision",
     title: "He Keeps Adding to the Vision",
     excerpt: "A quick extra update: what's been happening with BTJ, a possible move to Udon in Isan to train with E3 Partners through Scott's residency program, the goal of one new-generation church in a year, an honest look at the new Isan Bible translation, and how you can pray for Goi and me as we decide.",
+    audio: {
+      src: '/audio/update65-he-keeps-adding-to-the-vision.mp3',
+      title: 'Listen to this update',
+      note: 'Read by Jerod · about 13 minutes',
+    },
     body: [
       { type: 'p', text: "Shalom everyone!" },
       { type: 'p', text: "Yes, I know I just wrote you on Friday. But so much has been going on with BTJ, and now it looks like the L-rd wants to add to the vision He gave me. I didn't really want to sit on it for a week." },
