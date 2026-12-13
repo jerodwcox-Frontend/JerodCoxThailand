@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { updates, support } from '../data';
 import { PlayIcon } from '../components/icons';
@@ -31,6 +32,20 @@ function linkify(text) {
 export default function UpdateDetailPage() {
   const { slug } = useParams();
   const update = updates.find((u) => u.slug === slug);
+
+  // Give each update its own title and description for Google and link previews.
+  useEffect(() => {
+    if (!update) return;
+    const prevTitle = document.title;
+    const meta = document.querySelector('meta[name="description"]');
+    const prevDesc = meta?.getAttribute('content');
+    document.title = update.seo?.title ?? `${update.title} | Mission Update from Thailand`;
+    if (meta) meta.setAttribute('content', update.seo?.description ?? update.excerpt ?? prevDesc ?? '');
+    return () => {
+      document.title = prevTitle;
+      if (meta && prevDesc != null) meta.setAttribute('content', prevDesc);
+    };
+  }, [update]);
 
   if (!update) return <Navigate to="/updates" replace />;
 
