@@ -50,6 +50,11 @@ export const updates = [
       title: "A Joy That Always Wins | Missionary Update from Thailand #66",
       description: "A Thailand missionary on joy, Hudson Taylor's grandson and the start of Back to Jerusalem, and learning Thai culture with humility.",
     },
+    audio: {
+      src: '/audio/update66-a-joy-that-always-wins.mp3',
+      title: 'Listen to this update',
+      note: 'Read by Jerod · about 15 minutes',
+    },
     body: [
       { type: "p", text: "Shalom everyone!" },
       { type: "p", text: "Before you read any further, I have a riddle for you. Why would a grown man cover himself from head to toe in mayonnaise?" },
