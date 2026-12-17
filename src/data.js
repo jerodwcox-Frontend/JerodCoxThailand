@@ -1839,6 +1839,7 @@ export const lessons = [
       src: "/audio/lesson6-vayigash.mp3",
       title: "Listen to this lesson",
       note: "Recorded live with the group by Jerod, December 2026, with readings by Zane and Marie",
+      spotifyUrl: "https://open.spotify.com/episode/31yReP3vxgrbmr3pzrmV8v",
     },
     centralQuestion: "What is one entry you've been carrying in your own account book, and what could you do about it before Shabbat that costs you and not them?",
     body: [
