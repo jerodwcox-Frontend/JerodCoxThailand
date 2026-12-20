@@ -44,6 +44,11 @@ export const updates = [
   {
     week: 67,
     slug: "week-67-a-story-told-in-thai",
+    audio: {
+      src: '/audio/update67-a-story-told-in-thai.mp3',
+      title: 'Listen to this update',
+      note: 'Read by Jerod · about 16 minutes',
+    },
     title: "A Story Told in Thai",
     excerpt: "A hard conversation about whether I'm sharing the Gospel enough, why I believe tentmaking is biblical (Paul did both), how Thai-language churches in Bangkok present the Gospel, and the simple ten-part Thai story about Jesus I'm learning to tell.",
     seo: {
