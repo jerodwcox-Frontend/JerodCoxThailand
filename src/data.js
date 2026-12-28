@@ -2090,8 +2090,6 @@ export const lessons = [
       { type: "p", text: "This Friday is Christmas Day, and at sundown Shabbat begins. That night, put your hands on someone and bless them. A child, a grandchild, your husband, your wife. Call them if they're far away. Look back at what G-d has done. Look up. Look forward, and say it out loud." },
       { type: "p", text: "And then take one arrow off the string. You know the one. You may tremble. That's fine. Yosef did." },
       { type: "p", text: "My hands on the bow. His hands on mine." },
-      { type: "p", text: "Let's pray." },
-      { type: "p", text: "G-d of Avraham and Yitz'chak, G-d who has fed us all our lives long to this day, Angel who redeemed us, bless us tonight. When Your hands look crossed to us, teach us to trust that You know. Some of us are holding a bow, and our arms are tired. Put Your hands over ours. Give us the wanting, and then give us the strength. We climb down from the judge's seat, and we give it back to You. Show us who needs a word this week, and which word. Comfort everyone here who has watched a father's or a mother's hands go still. You visited us when Your Son was born, and You're coming again. Until You do, keep Your pierced hands lifted over this fellowship, over Israel, and over every son and daughter who thinks they've been thrown out. In the name of Y'shua the Messiah, who opened what was closed, amen." },
       { type: "h3", text: "Takeaways" },
       {
         type: "list",
