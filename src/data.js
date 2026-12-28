@@ -2315,6 +2315,7 @@ export const lessons = [
       src: "/audio/lesson5-chanukah.mp3",
       title: "Listen to this lesson",
       note: "Recorded live with the group by Jerod, December 2026, with readings by Valerie, Zane and Marie",
+      spotifyUrl: "https://open.spotify.com/episode/301xNNzp8qzAZMBrwldTE3",
     },
     centralQuestion: "Who is one person you know who has never seen where the fire comes from, and what will you do about it before the last Chanukah light is lit?",
     body: [
@@ -2456,6 +2457,7 @@ export const lessons = [
       src: "/audio/lesson4-vayeshev.mp3",
       title: "Listen to this lesson",
       note: "Recorded by Jerod, December 2026",
+      spotifyUrl: "https://open.spotify.com/episode/2n7800z7p5udIXXmnbQyQB",
     },
     centralQuestion: "Who are the wanderers in your field this week, and will you stop and ask them what they're looking for?",
     body: [
