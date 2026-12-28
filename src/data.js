@@ -1969,6 +1969,7 @@ export const lessons = [
       src: "/audio/lesson7-vayechi.mp3",
       title: "Listen to this lesson",
       note: "Recorded live with the group by Jerod, December 2026, with readings by Valerie, Zane and Marie · about 44 minutes",
+      spotifyUrl: "https://open.spotify.com/episode/5YSlKiB1eAcaQ7pFiYkQVq",
     },
     centralQuestion: "What is one arrow you could take off the string this week?",
     body: [
