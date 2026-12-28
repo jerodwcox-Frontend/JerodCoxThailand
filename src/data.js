@@ -1959,6 +1959,55 @@ export const updates = [
 
 export const lessons = [
   {
+    slug: "joy-that-cant-be-taken-7-vayechi-my-hands-on-the-bow",
+    title: "My Hands on the Bow, His Hands on Mine",
+    subtitle: "Joy That Can't Be Taken: Philippians Through the Torah Portions · Lesson 7 · Vayechi (Genesis 47:28–50:26)",
+    translationNote: "וַיְחִי — Vayechi, “and he lived” (Genesis 47:28)",
+    excerpt: "The portion is called \"and he lived,\" but it's told from a deathbed. Follow the hands: crossed hands, trembling hands, open hands, and one more pair that isn't in Genesis at all.",
+    passages: ["Genesis 48:14–16", "Genesis 49:22–24", "2 Kings 13:14–17", "Philippians 2:12–13", "Genesis 50:15–21", "Genesis 50:24–26", "Luke 24:38–40, 50–52"],
+    audio: {
+      src: "/audio/lesson7-vayechi.mp3",
+      title: "Listen to this lesson",
+      note: "Recorded live with the group by Jerod, December 2026, with readings by Valerie, Zane and Marie · about 44 minutes",
+    },
+    centralQuestion: "What is one arrow you could take off the string this week?",
+    body: [
+      { type: "p", text: "Look at your hands for a moment. Turn them over. Think of everything they've held. Hands remember." },
+      { type: "p", text: "This week we come to the last chapters of Genesis. The portion is called Vayechi, \"and he lived,\" and that's strange, because it's about two men dying. As you listen, watch the hands. They're all over this portion." },
+      { type: "h3", text: "What to listen for" },
+      {
+        type: "list",
+        items: [
+          "Crossed hands. Ya'akov, Jacob, can barely see, but he crosses his arms to bless Yosef's sons. G-d's hands know where they're going, even when they look crossed.",
+          "Trembling hands. Yosef, Joseph, has a bow, and he holds it. \"The arms of his hands were made strong\" by the hands of the Mighty One of Ya'akov. The work is really mine, and the strength is really His.",
+          "Open hands. The brothers expect revenge. Yosef asks, \"Am I in the place of G-d?\" and lets it go.",
+          "The last pair of hands. They aren't in Genesis at all. They belong to Y'shua, Jesus, and they're still lifted up in blessing.",
+        ],
+      },
+      { type: "h3", text: "This week's assignment" },
+      { type: "p", text: "Put your hands on someone and bless them: a child, a grandchild, your husband, your wife. Call them if they're far away. Look back at what G-d has done. Look up. Look forward, and say it out loud. Then take one arrow off the string. You know the one." },
+      { type: "p", text: "My hands on the bow. His hands on mine." },
+      { type: "h3", text: "Scriptures used in this lesson, by book" },
+      {
+        type: "list",
+        items: [
+          "Genesis 3:6; 3:18; 48:3; 48:14–16; 48:19; 48:21; 49:9; 49:22–24; 49:28; 50:10; 50:15–21; 50:24–26",
+          "Judges 9:8–15",
+          "2 Kings 13:14–19; 13:21",
+          "Psalm 23",
+          "Matthew 2:11",
+          "Luke 1:68; 24:38–40; 24:50–52",
+          "John 19:2; 20:12",
+          "Romans 12:19; 14:5–6",
+          "Galatians 4:4",
+          "Philippians 2:12–13",
+          "1 Thessalonians 5:14",
+          "Revelation 5:5; 19:12; 21:24",
+        ],
+      },
+    ],
+  },
+  {
     slug: "joy-that-cant-be-taken-6-vayigash-take-me-instead",
     title: "Take Me Instead",
     subtitle: "Joy That Can't Be Taken: Philippians Through the Torah Portions · Lesson 6 · Vayigash (Genesis 44:18–47:27 · Ezekiel 37:15–28)",
