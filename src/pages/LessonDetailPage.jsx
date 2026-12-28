@@ -1,6 +1,7 @@
 import { Link, useParams, Navigate } from 'react-router-dom';
-import { lessons, podcast } from '../data';
+import { lessons } from '../data';
 import { PlayIcon } from '../components/icons';
+import ListenLinks from '../components/ListenLinks';
 
 function GemBlock({ block }) {
   return (
@@ -100,26 +101,7 @@ export default function LessonDetailPage() {
             )}
             <div className="lesson-audio-footer">
               {lesson.audio.note && <span>{lesson.audio.note}</span>}
-              {lesson.audio.spotifyUrl && (
-                <a
-                  className="spotify-link"
-                  href={lesson.audio.spotifyUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Listen on Spotify ↗
-                </a>
-              )}
-              {lesson.audio.spotifyUrl && (
-                <a
-                  className="pocketcasts-link"
-                  href={podcast.pocketCastsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Pocket Casts ↗
-                </a>
-              )}
+              <ListenLinks spotifyUrl={lesson.audio.spotifyUrl} />
               {lesson.audio.driveId && (
                 <a
                   href={`https://drive.google.com/file/d/${lesson.audio.driveId}/view`}

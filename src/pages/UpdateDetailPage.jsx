@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { updates, support } from '../data';
 import { PlayIcon } from '../components/icons';
+import ListenLinks from '../components/ListenLinks';
 
 const URL_RE = /(https?:\/\/[^\s]+)/g;
 const SITE = 'https://www.jerodinthailand.com';
@@ -67,11 +68,10 @@ export default function UpdateDetailPage() {
             <audio className="update-audio-player" controls preload="metadata" src={update.audio.src}>
               Your browser can't play this audio. <a href={update.audio.src}>Download the recording</a>.
             </audio>
-            {update.audio.note && (
-              <div className="lesson-audio-footer">
-                <span>{update.audio.note}</span>
-              </div>
-            )}
+            <div className="lesson-audio-footer">
+              {update.audio.note && <span>{update.audio.note}</span>}
+              <ListenLinks spotifyUrl={update.audio.spotifyUrl} />
+            </div>
           </div>
         )}
 

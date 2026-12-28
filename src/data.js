@@ -48,6 +48,7 @@ export const updates = [
       src: '/audio/update67-a-story-told-in-thai.mp3',
       title: 'Listen to this update',
       note: 'Read by Jerod · about 16 minutes',
+      spotifyUrl: 'https://open.spotify.com/episode/0n0T2fXhZQWAnY4POb7omT',
     },
     title: "A Story Told in Thai",
     excerpt: "A hard conversation about whether I'm sharing the Gospel enough, why I believe tentmaking is biblical (Paul did both), how Thai-language churches in Bangkok present the Gospel, and the simple ten-part Thai story about Jesus I'm learning to tell.",
@@ -184,6 +185,7 @@ export const updates = [
       src: '/audio/update66-a-joy-that-always-wins.mp3',
       title: 'Listen to this update',
       note: 'Read by Jerod · about 15 minutes',
+      spotifyUrl: 'https://open.spotify.com/episode/7AScL4Ft9MAktAE01IkUNG',
     },
     body: [
       { type: "p", text: "Shalom everyone!" },
@@ -316,6 +318,7 @@ export const updates = [
       src: '/audio/update65-he-keeps-adding-to-the-vision.mp3',
       title: 'Listen to this update',
       note: 'Read by Jerod · about 13 minutes',
+      spotifyUrl: 'https://open.spotify.com/episode/6rtKOI0jsWOgrXtwppU0eP',
     },
     body: [
       { type: 'p', text: "Shalom everyone!" },
@@ -430,6 +433,7 @@ export const updates = [
       src: '/audio/update64-hope-has-a-name.mp3',
       title: 'Listen to this update',
       note: 'Read by Jerod · about 9 minutes',
+      spotifyUrl: 'https://open.spotify.com/episode/43GTQd9ty8rd6juA4XSFZI',
     },
     body: [
       { type: 'p', text: "Shalom everyone!" },
@@ -557,6 +561,7 @@ export const updates = [
       src: '/audio/update63-what-if-g-d-said-yes.mp3',
       title: 'Listen to this update',
       note: 'Read by Jerod · about 16 minutes',
+      spotifyUrl: 'https://open.spotify.com/episode/4FN3ezX86IPrpybyX6kXRK',
     },
     body: [
       { type: 'p', text: "Shalom everyone, and Happy Thanksgiving!" },
@@ -678,6 +683,7 @@ export const updates = [
       src: '/audio/update62-no-reason-given.mp3',
       title: 'Listen to this update',
       note: 'Read by Jerod · about 15 minutes',
+      spotifyUrl: 'https://open.spotify.com/episode/4vt8x1Qc5fxB4D11pevkds',
     },
     body: [
       { type: 'p', text: "Shalom everyone," },
@@ -761,6 +767,7 @@ export const updates = [
       src: '/audio/update61-ngao.mp3',
       title: 'Listen to this update',
       note: 'Read by Jerod · about 26 minutes',
+      spotifyUrl: 'https://open.spotify.com/episode/6OJqxezjsMR4dslZRPp9aw',
     },
     body: [
       { type: 'p', text: "Shalom everyone," },
