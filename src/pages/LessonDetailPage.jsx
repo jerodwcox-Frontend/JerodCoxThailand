@@ -101,6 +101,7 @@ export default function LessonDetailPage() {
             )}
             <div className="lesson-audio-footer">
               {lesson.audio.note && <span>{lesson.audio.note}</span>}
+              {lesson.audio.feedbackPath && <Link to={lesson.audio.feedbackPath}>Tell me what you think</Link>}
               <ListenLinks spotifyUrl={lesson.audio.spotifyUrl} />
               {lesson.audio.driveId && (
                 <a

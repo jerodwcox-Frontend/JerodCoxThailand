@@ -2454,9 +2454,10 @@ export const lessons = [
     excerpt: "A nameless man in a field stops for a wandering boy and asks one question. A study on Yosef, Y'hudah and Tamar, the law of the lost ox, and a Hanukkah light that comes down low enough to be seen.",
     passages: ["Genesis 37:14–17", "Exodus 23:4", "Genesis 37:18–20", "Matthew 21:37–38", "Genesis 38:25–26", "Genesis 50:20", "Luke 15:4–6"],
     audio: {
-      src: "/audio/lesson4-vayeshev.mp3",
-      title: "Listen to this lesson",
-      note: "Recorded by Jerod, December 2026",
+      src: "/audio/lesson4-vayeshev-ai-trial.mp3",
+      title: "Listen to this lesson (AI voice trial)",
+      note: "This is a trial: the teacher and the readers are AI voices, reading my lesson. I would love your feedback!",
+      feedbackPath: "/comments",
       spotifyUrl: "https://open.spotify.com/episode/2n7800z7p5udIXXmnbQyQB",
     },
     centralQuestion: "Who are the wanderers in your field this week, and will you stop and ask them what they're looking for?",
