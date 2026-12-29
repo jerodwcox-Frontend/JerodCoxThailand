@@ -29,6 +29,7 @@ export const remoteWork = {
   intro:
     "Jerod is also looking for remote front-end development or freelance IT work to help support the mission while serving in Thailand. Experience includes HTML, CSS, JavaScript, React, APIs, and responsive web design.",
   projects: [
+    { label: 'Ultraverse — NFT Marketplace (Internship Project)', href: 'https://jerod-internship.vercel.app/' },
     { label: 'Library React Tutorial', href: 'https://library-react-tutorial-update.vercel.app/' },
     { label: 'Final Project — API Integration', href: 'https://jerodwcox-frontend.github.io/final-project-API/' },
   ],
