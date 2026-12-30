@@ -6,7 +6,8 @@ const pick = (list) => list[Math.floor(Math.random() * list.length)];
 const rand = (a, b) => a + Math.random() * (b - a);
 
 // Fireworks, confetti and drifting golden petals. Stops by itself, and pauses off screen.
-export default function Celebration() {
+// fireworks={false} gives one toss of confetti and petals only.
+export default function Celebration({ fireworks = true }) {
   const ref = useRef(null);
 
   useEffect(() => {
@@ -17,9 +18,9 @@ export default function Celebration() {
     let h = 0;
     let raf = 0;
     let last = 0;
-    let clock = 0;
+    let clock = fireworks ? 0 : LAUNCH_FOR;
     let nextRocket = 0.5;
-    let finale = false;
+    let finale = !fireworks;
     let visible = true;
     let rockets = [];
     let sparks = [];
@@ -201,7 +202,7 @@ export default function Celebration() {
       ro.disconnect();
       io.disconnect();
     };
-  }, []);
+  }, [fireworks]);
 
   return <canvas ref={ref} className="ny-canvas" aria-hidden="true" />;
 }

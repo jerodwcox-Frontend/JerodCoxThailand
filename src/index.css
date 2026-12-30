@@ -1579,7 +1579,20 @@ a.contact-card:hover {
   overflow-x: clip;
 }
 
-@media (prefers-reduced-motion: no-preference) {
+main,
+.site-footer {
+  overflow-x: clip;
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  [data-auto='wait'] {
+    opacity: 0;
+  }
+
+  [data-auto='in'] {
+    animation: swoop 1s cubic-bezier(0.2, 0.75, 0.25, 1) var(--d, 0s) backwards;
+  }
+
   .swoop:not(.swoop-in) [data-swoop],
   .swoop-card:not(.swoop-in) .message-card {
     opacity: 0;

@@ -2,9 +2,8 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import Swoop from './Swoop';
 import Celebration from './Celebration';
+import { isNewYearSeason } from '../season';
 
-// The greeting takes itself down after January 15, 2027 (Bangkok time).
-const SHOW_UNTIL = new Date('2027-01-16T00:00:00+07:00');
 const d = (seconds) => ({ '--d': `${seconds}s` });
 
 function Fields() {
@@ -37,7 +36,7 @@ function Fields() {
 
 export default function NewYearGreeting() {
   const [run, setRun] = useState(0);
-  if (new Date() >= SHOW_UNTIL) return null;
+  if (!isNewYearSeason()) return null;
 
   return (
     <Swoop key={run} className="ny" aria-labelledby="ny-title">
