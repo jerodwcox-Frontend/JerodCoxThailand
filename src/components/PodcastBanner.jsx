@@ -15,7 +15,7 @@ export default function PodcastBanner({ episode }) {
           {episode ? episode.note : 'Listen to the weekly lessons on Spotify or Pocket Casts'}
         </span>
         {episode && (
-          <audio className="podcast-banner-player" controls preload="none" src={episode.src} aria-label={episode.title} />
+          <audio className="podcast-banner-player" controls preload="metadata" src={episode.src} aria-label={episode.title} />
         )}
       </span>
       <span className="podcast-banner-links">
