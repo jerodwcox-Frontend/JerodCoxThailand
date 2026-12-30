@@ -1,7 +1,7 @@
 import { Link, Navigate, useLocation } from 'react-router-dom';
-import PuzzleImage from '../components/PuzzleImage';
+import PodcastBanner from '../components/PodcastBanner';
 import PageBanner from '../components/PageBanner';
-import { lessons, podcast } from '../data';
+import { lessons } from '../data';
 import { PlayIcon } from '../components/icons';
 
 export default function LessonsPage() {
@@ -19,32 +19,7 @@ export default function LessonsPage() {
 
       <section className="updates-list">
         <div className="container">
-          <div className="podcast-banner">
-            <PuzzleImage src="/images/podcast-cover-puzzle.jpg" />
-            <span className="podcast-banner-text">
-              <span className="update-week">Podcast</span>
-              <strong>{podcast.name}</strong>
-              <span>Listen to the weekly lessons on Spotify or Pocket Casts</span>
-            </span>
-            <span className="podcast-banner-links">
-              <a
-                className="podcast-banner-cta"
-                href={podcast.spotifyUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Listen on Spotify ↗
-              </a>
-              <a
-                className="podcast-banner-cta podcast-banner-cta-pocketcasts"
-                href={podcast.pocketCastsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Listen on Pocket Casts ↗
-              </a>
-            </span>
-          </div>
+          <PodcastBanner />
 
           {lessons.map((l) => (
             <Link className="update-card" to={`/lessons/${l.slug}`} key={l.slug}>

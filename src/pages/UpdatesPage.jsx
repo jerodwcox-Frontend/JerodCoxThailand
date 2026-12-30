@@ -1,7 +1,11 @@
 import { Link } from 'react-router-dom';
 import PageBanner from '../components/PageBanner';
 import { updates } from '../data';
+import PodcastBanner from '../components/PodcastBanner';
 import MailingListSignup from '../components/MailingListSignup';
+
+// Newest update that has a recording
+const latest = updates.find((u) => u.audio);
 
 export default function UpdatesPage() {
   return (
@@ -14,6 +18,17 @@ export default function UpdatesPage() {
 
       <section className="updates-list">
         <div className="container">
+          {latest && (
+            <PodcastBanner
+              episode={{
+                title: `Update #${latest.week}: ${latest.title}`,
+                href: `/updates/${latest.slug}`,
+                note: latest.audio.note,
+                spotifyUrl: latest.audio.spotifyUrl,
+              }}
+            />
+          )}
+
           <MailingListSignup />
 
           {updates.map((u) => (
