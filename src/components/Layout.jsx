@@ -8,7 +8,8 @@ export default function Layout() {
   const location = useLocation();
 
   useEffect(() => {
-    window.scrollTo(0, 0);
+    // Links like /updates#optout scroll to their own spot
+    if (!window.location.hash) window.scrollTo(0, 0);
   }, [location.pathname]);
 
   useAutoSwoop(location.pathname);

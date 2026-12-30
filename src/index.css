@@ -1843,3 +1843,14 @@ main,
     flex-basis: 100%;
   }
 }
+
+/* Keep the mailing list form clear of the sticky menu when a link jumps to it */
+.signup {
+  scroll-margin-top: 165px;
+}
+
+@media (max-width: 860px) {
+  .signup {
+    scroll-margin-top: 235px;
+  }
+}
