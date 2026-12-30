@@ -24,6 +24,7 @@ export default function UpdatesPage() {
                 title: `Update #${latest.week}: ${latest.title}`,
                 href: `/updates/${latest.slug}`,
                 note: latest.audio.note,
+                src: latest.audio.src,
                 spotifyUrl: latest.audio.spotifyUrl,
               }}
             />

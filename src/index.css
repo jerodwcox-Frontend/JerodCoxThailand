@@ -999,7 +999,7 @@ a.contact-card:hover {
   font-size: 1.3rem;
 }
 
-.podcast-banner-text span:last-child {
+.podcast-banner-text strong + span {
   color: rgba(255, 255, 255, 0.75);
   font-size: 0.95rem;
 }
@@ -1778,7 +1778,14 @@ main,
   }
 }
 
-/* ---------------- Podcast picture puzzle (Lessons) ---------------- */
+/* ---------------- Podcast picture puzzle (Lessons and Updates) ---------------- */
+.podcast-banner-player {
+  width: 100%;
+  max-width: 420px;
+  height: 44px;
+  margin-top: 0.75rem;
+}
+
 .puzzle {
   position: relative;
   z-index: 1;
