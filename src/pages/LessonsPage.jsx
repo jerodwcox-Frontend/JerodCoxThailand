@@ -1,4 +1,5 @@
 import { Link, Navigate, useLocation } from 'react-router-dom';
+import PuzzleImage from '../components/PuzzleImage';
 import PageBanner from '../components/PageBanner';
 import { lessons, podcast } from '../data';
 import { PlayIcon } from '../components/icons';
@@ -19,7 +20,7 @@ export default function LessonsPage() {
       <section className="updates-list">
         <div className="container">
           <div className="podcast-banner">
-            <img src="/images/podcast-cover.jpg" alt="" width="72" height="72" />
+            <PuzzleImage src="/images/podcast-cover-puzzle.jpg" />
             <span className="podcast-banner-text">
               <span className="update-week">Podcast</span>
               <strong>{podcast.name}</strong>

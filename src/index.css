@@ -1777,3 +1777,62 @@ main,
     font-size: 30vw;
   }
 }
+
+/* ---------------- Podcast picture puzzle (Lessons) ---------------- */
+.puzzle {
+  position: relative;
+  z-index: 1;
+  width: 220px;
+  height: 220px;
+  flex-shrink: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.puzzle-edge {
+  fill: none;
+  stroke: var(--gold-400);
+  stroke-width: 2.5;
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .podcast-banner[data-auto='in'] .puzzle-piece {
+    animation: puzzle-fly 1.1s cubic-bezier(0.3, 0.6, 0.3, 1) var(--pd) backwards;
+  }
+
+  .podcast-banner[data-auto='in'] .puzzle-done {
+    animation: puzzle-done 0.8s ease 4.6s backwards;
+  }
+}
+
+@keyframes puzzle-fly {
+  0% {
+    opacity: 0;
+    transform: translate(var(--px), var(--py)) rotate(var(--pr)) scale(1.5);
+  }
+  15% {
+    opacity: 1;
+  }
+  80% {
+    transform: translate(0, 0) rotate(0deg) scale(1.12);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes puzzle-done {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .puzzle {
+    margin: 0 auto;
+  }
+
+  .podcast-banner-text {
+    flex-basis: 100%;
+  }
+}
