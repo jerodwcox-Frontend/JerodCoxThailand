@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom';
 import Hero from '../components/Hero';
+import NewYearGreeting from '../components/NewYearGreeting';
+import Swoop from '../components/Swoop';
 import MessageBox from '../components/MessageBox';
 import { updates, lessons } from '../data';
 import { BookIcon, HeartIcon, HandsIcon } from '../components/icons';
@@ -16,33 +18,40 @@ export default function Home() {
 
   return (
     <>
+      <NewYearGreeting />
+
       <Hero />
 
       {latest && (
-        <section className="latest-update">
+        <Swoop className="latest-update">
           <div className="container">
-            <div className="section-head">
+            <div className="section-head" data-swoop="left">
               <span className="eyebrow">Latest from the field</span>
               <h2>{latest.label ?? `Week ${latest.week}`}: {latest.title}</h2>
               <p>{latest.excerpt}</p>
             </div>
-            <Link className="btn btn-primary" to={`/updates/${latest.slug}`}>
+            <Link
+              className="btn btn-primary"
+              to={`/updates/${latest.slug}`}
+              data-swoop="right"
+              style={{ '--d': '0.2s' }}
+            >
               Read the Full Update
             </Link>
           </div>
-        </section>
+        </Swoop>
       )}
 
       {lesson && (
-        <section className="latest-lesson">
+        <Swoop className="latest-lesson">
           <div className="container">
-            <div className="section-head">
+            <div className="section-head" data-swoop="left">
               <span className="eyebrow">This week's study</span>
               <h2>{lesson.title}</h2>
               {lesson.subtitle && <p className="latest-lesson-sub">{lesson.subtitle}</p>}
               <p>{lesson.excerpt}</p>
             </div>
-            <div className="latest-lesson-actions">
+            <div className="latest-lesson-actions" data-swoop="right" style={{ '--d': '0.2s' }}>
               <Link className="btn btn-primary" to={`/lessons/${lesson.slug}`}>
                 Read the Study
               </Link>
@@ -51,14 +60,20 @@ export default function Home() {
               </Link>
             </div>
           </div>
-        </section>
+        </Swoop>
       )}
 
-      <section className="explore">
+      <Swoop className="explore">
         <div className="container">
           <div className="explore-grid">
-            {quickLinks.map(({ icon: Icon, label, desc, href }) => (
-              <Link className="explore-card" to={href} key={href}>
+            {quickLinks.map(({ icon: Icon, label, desc, href }, i) => (
+              <Link
+                className="explore-card"
+                to={href}
+                key={href}
+                data-swoop={['left', 'up', 'right'][i]}
+                style={{ '--d': `${i * 0.12}s` }}
+              >
                 <span className="explore-icon">
                   <Icon />
                 </span>
@@ -69,9 +84,11 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </Swoop>
 
-      <MessageBox />
+      <Swoop as="div" className="swoop-card">
+        <MessageBox />
+      </Swoop>
     </>
   );
 }

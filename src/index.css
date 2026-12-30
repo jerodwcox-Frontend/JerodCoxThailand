@@ -1573,3 +1573,192 @@ a.contact-card:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------------- Swoop-in motion (see components/Swoop.jsx) ---------------- */
+.swoop {
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .swoop:not(.swoop-in) [data-swoop],
+  .swoop-card:not(.swoop-in) .message-card {
+    opacity: 0;
+  }
+
+  .swoop-in [data-swoop],
+  .swoop-card.swoop-in .message-card {
+    animation: swoop 1s cubic-bezier(0.2, 0.75, 0.25, 1) var(--d, 0s) backwards;
+  }
+
+  [data-swoop='left'] { --x: -70vw; --y: 60px; --r: -10deg; }
+  [data-swoop='right'] { --x: 70vw; --y: 60px; --r: 10deg; }
+  [data-swoop='up'],
+  .message-card { --x: 0px; --y: 160px; --r: 3deg; }
+  [data-swoop='down'] { --x: 0px; --y: -220px; --r: -6deg; }
+}
+
+@keyframes swoop {
+  0% {
+    opacity: 0;
+    translate: var(--x) var(--y);
+    rotate: var(--r);
+  }
+  30% {
+    opacity: 1;
+  }
+  68% {
+    translate: calc(var(--x) * -0.02) -12px;
+    rotate: calc(var(--r) * -0.18);
+  }
+  100% {
+    opacity: 1;
+    translate: 0 0;
+    rotate: 0deg;
+  }
+}
+
+/* ---------------- New Year greeting (Home, through Jan 15, 2027) ---------------- */
+.ny {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #071713, #0f3429 62%, #2c6650);
+  color: var(--white);
+  padding: 3.5rem 0 11rem;
+}
+
+.ny-canvas,
+.ny-fields {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+}
+
+.ny-canvas {
+  top: 0;
+  height: 100%;
+}
+
+.ny-fields {
+  bottom: 0;
+  height: 190px;
+  overflow: visible;
+}
+
+.ny-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.ny h2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.25em;
+  color: var(--white);
+  font-size: clamp(2.7rem, 6vw, 4.2rem);
+  line-height: 1.02;
+}
+
+.ny-copy p {
+  max-width: 34rem;
+  margin-top: 1rem;
+  font-size: 1.08rem;
+  text-shadow: 0 1px 6px #071713;
+}
+
+.ny-copy .ny-thai {
+  margin-top: 0.5rem;
+  color: #f6d67a;
+  font-family: var(--font-display), 'Noto Serif Thai', serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.ny-copy .ny-blessing {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: #ffe39a;
+}
+
+.ny-blessing span {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--white);
+  white-space: nowrap;
+}
+
+.ny-sign {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 1.4rem 0 1.6rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.7rem;
+}
+
+.ny-sign img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #f6d67a;
+}
+
+.ny-year {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  justify-content: center;
+  gap: 0 0.06em;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(9rem, 20vw, 15rem);
+  line-height: 0.86;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.ny-year span:nth-child(1) { color: #f6d67a; }
+.ny-year span:nth-child(2) { color: #ff8f7d; }
+.ny-year span:nth-child(3) { color: #f7a8c4; }
+.ny-year span:nth-child(4) { color: #ffc25c; }
+
+.ny-replay {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 1rem;
+  min-height: 44px;
+  padding: 0 1.1rem;
+  border: 0;
+  border-radius: 999px;
+  background: #071713;
+  color: #ffe39a;
+  font: 600 0.9rem var(--font-body);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ny-replay {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .ny {
+    padding-top: 2.25rem;
+  }
+
+  .ny-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .ny-year {
+    order: -1;
+    grid-template-columns: repeat(4, auto);
+    justify-content: start;
+    font-size: 30vw;
+  }
+}
