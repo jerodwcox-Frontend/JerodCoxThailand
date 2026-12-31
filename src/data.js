@@ -1977,6 +1977,7 @@ export const lessons = [
       src: "/audio/lesson8-shemot-part1.mp3",
       title: "Listen to this lesson",
       note: "Recorded live with the group by Jerod, December 2026 · about 23 minutes",
+      spotifyUrl: "https://open.spotify.com/episode/1bckYXNp5vm74h2IesMhkf",
     },
     centralQuestion: "Whose name could you learn this week, and say to G-d every day?",
     body: [
